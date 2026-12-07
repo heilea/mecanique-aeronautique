@@ -3,6 +3,8 @@
 Bienvenue ! Le but n'est **pas** de devenir mécanicien avion, mais d'en savoir assez pour **comprendre ce que tu vois** quand on « ouvre le capot » d'un avion, comme tu le ferais avec une voiture 🚗.
 Chaque leçon prend 15 à 30 minutes, avec un **schéma**, des **comparaisons avec la voiture**, des **idées reçues** et un **défi**.
 
+🌐 **Version site web** (plus agréable sur téléphone) : https://heilea.github.io/mecanique-aeronautique/
+
 ![Les parties d'un avion](images/01-parties-avion.svg)
 
 ## 🚀 Comment utiliser ce cours

@@ -12,25 +12,25 @@
 
 ## ✈️ Partie 1 — Comprendre l'avion (questions 1 à 10)
 
-1. La partie **verticale** de la queue s'appelle…
+1. La partie **verticale** de la queue s'appelle…<br>
    A) le stabilisateur · B) la dérive · C) le saumon
-2. **Tribord**, c'est…
+2. **Tribord**, c'est…<br>
    A) la gauche · B) la droite · C) l'arrière
-3. Le **dessus** de l'aile s'appelle…
+3. Le **dessus** de l'aile s'appelle…<br>
    A) l'intrados · B) l'extrados · C) le bord de fuite
-4. Si un avion va **2 fois plus vite**, sa portance est multipliée par…
+4. Si un avion va **2 fois plus vite**, sa portance est multipliée par…<br>
    A) 2 · B) 3 · C) 4
-5. Le **décrochage**, c'est…
+5. Le **décrochage**, c'est…<br>
    A) le moteur qui cale · B) une incidence trop forte : l'aile ne porte plus · C) un pneu qui éclate
-6. Pour faire **pencher** l'avion (roulis), on utilise…
+6. Pour faire **pencher** l'avion (roulis), on utilise…<br>
    A) les ailerons · B) la profondeur · C) la gouverne de direction
-7. Le **trim** sert à…
+7. Le **trim** sert à…<br>
    A) freiner · B) annuler l'effort sur le manche · C) sortir les volets
-8. Au toucher des roues, les **spoilers** se lèvent pour…
+8. Au toucher des roues, les **spoilers** se lèvent pour…<br>
    A) porter davantage · B) mettre le poids sur les roues pour mieux freiner · C) refroidir les freins
-9. Les anneaux qui donnent sa forme au fuselage (les « côtes ») s'appellent…
+9. Les anneaux qui donnent sa forme au fuselage (les « côtes ») s'appellent…<br>
    A) les lisses · B) les cadres · C) les nervures
-10. On compte la vie d'un avion surtout en…
+10. On compte la vie d'un avion surtout en…<br>
     A) années · B) kilomètres · C) heures de vol et cycles
 
 <details>
@@ -54,25 +54,25 @@
 
 ## 🔥 Partie 2 — Les moteurs (questions 11 à 20)
 
-11. Combien de **magnétos** sur le moteur d'un Cessna 172 ?
+11. Combien de **magnétos** sur le moteur d'un Cessna 172 ?<br>
     A) 0 · B) 1 · C) 2
-12. Pour **arrêter** le moteur d'un Cessna, on tire…
+12. Pour **arrêter** le moteur d'un Cessna, on tire…<br>
     A) la manette noire (gaz) · B) la manette rouge (mélange) · C) la clé de contact
-13. Moteur arrêté, l'hélice d'un Cessna est…
+13. Moteur arrêté, l'hélice d'un Cessna est…<br>
     A) sans danger · B) toujours considérée comme dangereuse · C) bloquée par un frein
-14. Le **réchauffage carburateur** sert contre…
+14. Le **réchauffage carburateur** sert contre…<br>
     A) le givrage du carburateur · B) le froid dans la cabine · C) l'huile trop épaisse
-15. En **croisière**, une hélice à pas variable est plutôt…
+15. En **croisière**, une hélice à pas variable est plutôt…<br>
     A) au petit pas · B) au grand pas · C) en drapeau
-16. Mettre une hélice **en drapeau**, c'est…
+16. Mettre une hélice **en drapeau**, c'est…<br>
     A) aligner les pales avec le vent pour qu'elle ne freine plus · B) la faire tourner plus vite · C) la faire tourner à l'envers
-17. Dans quel ordre travaille un réacteur ?
+17. Dans quel ordre travaille un réacteur ?<br>
     A) comprimer, aspirer, détendre, brûler · B) aspirer, comprimer, brûler, détendre · C) brûler, aspirer, comprimer, détendre
-18. Sur un réacteur moderne, la **majorité de la poussée** vient…
+18. Sur un réacteur moderne, la **majorité de la poussée** vient…<br>
     A) du flux chaud (le cœur) · B) du flux froid (la soufflante) · C) des inverseurs
-19. Quel organe de voiture fonctionne comme le cœur d'un réacteur ?
+19. Quel organe de voiture fonctionne comme le cœur d'un réacteur ?<br>
     A) l'alternateur · B) le turbo · C) le radiateur
-20. L'**APU** fournit…
+20. L'**APU** fournit…<br>
     A) de la poussée pour décoller · B) de l'électricité et de l'air comprimé · C) du carburant de secours
 
 <details>
@@ -96,33 +96,33 @@
 
 ## 🔧 Partie 3 — Les systèmes (questions 21 à 34)
 
-21. Le carburant d'un A320 est surtout rangé…
+21. Le carburant d'un A320 est surtout rangé…<br>
     A) dans le fuselage · B) dans les ailes · C) dans la queue
-22. Quel carburant met-on dans un **ATR 72** ?
+22. Quel carburant met-on dans un **ATR 72** ?<br>
     A) de l'AVGAS · B) du Jet A-1 (kérosène) · C) du SP98
-23. Pendant la purge, une **bulle transparente** au fond du gobelet, c'est…
+23. Pendant la purge, une **bulle transparente** au fond du gobelet, c'est…<br>
     A) de l'air · B) de l'eau · C) de l'huile
-24. Combien de **circuits hydrauliques** sur un A320 ?
+24. Combien de **circuits hydrauliques** sur un A320 ?<br>
     A) 1 · B) 2 · C) 3
-25. Le bruit de **« chien qui aboie »** sous un A320, c'est…
+25. Le bruit de **« chien qui aboie »** sous un A320, c'est…<br>
     A) la PTU · B) l'APU · C) le train qui rentre
-26. Pourquoi l'électricité d'avion est-elle en **400 Hz** ?
+26. Pourquoi l'électricité d'avion est-elle en **400 Hz** ?<br>
     A) pour faire joli · B) pour des équipements plus petits et plus légers · C) pour plus de puissance
-27. Si une génératrice tombe en panne, que coupe-t-on **en premier** ?
+27. Si une génératrice tombe en panne, que coupe-t-on **en premier** ?<br>
     A) les écrans des pilotes · B) les cuisines (fours, cafetières) · C) un moteur
-28. Les pneus d'un avion de ligne sont gonflés…
+28. Les pneus d'un avion de ligne sont gonflés…<br>
     A) à l'air · B) à l'hélium · C) à l'azote
-29. « **Trois vertes** » au cockpit, ça veut dire…
+29. « **Trois vertes** » au cockpit, ça veut dire…<br>
     A) les 3 circuits hydrauliques fonctionnent · B) le train est sorti et verrouillé · C) les réservoirs sont pleins
-30. La **pression de la cabine** est réglée par…
+30. La **pression de la cabine** est réglée par…<br>
     A) les packs · B) la vanne de sortie (outflow valve) · C) les hublots
-31. Le **tube de Pitot** mesure…
+31. Le **tube de Pitot** mesure…<br>
     A) l'altitude · B) la pression due à la vitesse · C) la température
-32. Les **boîtes noires** sont…
+32. Les **boîtes noires** sont…<br>
     A) noires · B) orange · C) blanches
-33. Le feu au bout de l'aile **droite** est…
+33. Le feu au bout de l'aile **droite** est…<br>
     A) rouge · B) vert · C) blanc
-34. Le feu **rouge clignotant** sur le fuselage (beacon) signifie…
+34. Le feu **rouge clignotant** sur le fuselage (beacon) signifie…<br>
     A) « mes moteurs tournent » · B) « je vais atterrir » · C) « j'ai une panne »
 
 <details>
@@ -150,17 +150,17 @@
 
 ## 🧑‍🔧 Partie 4 — Entretien et ATR (questions 35 à 40)
 
-35. Du **plus fréquent** au **plus rare** :
+35. Du **plus fréquent** au **plus rare** :<br>
     A) visite A, visite C, tour avion · B) tour avion, visite A, visite C · C) visite C, visite A, tour avion
-36. La licence **B2** concerne…
+36. La licence **B2** concerne…<br>
     A) les moteurs · B) l'avionique (électricité, électronique) · C) la peinture
-37. La **MEL**, c'est…
+37. La **MEL**, c'est…<br>
     A) la liste de ce qui peut être en panne sans empêcher de voler · B) la liste des passagers · C) le catalogue des pièces
-38. Après une intervention, un avion ne repart pas sans…
+38. Après une intervention, un avion ne repart pas sans…<br>
     A) le plein complet · B) la signature d'une APRS par un mécano habilité · C) un vol d'essai
-39. Sur un ATR, le **mode Hotel**, c'est…
+39. Sur un ATR, le **mode Hotel**, c'est…<br>
     A) le moteur gauche coupé pour l'embarquement · B) le moteur droit qui tourne avec l'hélice bloquée · C) l'APU dans la queue
-40. La principale différence entre un **ATR 42** et un **ATR 72** :
+40. La principale différence entre un **ATR 42** et un **ATR 72** :<br>
     A) des moteurs totalement différents · B) la longueur et le nombre de places · C) l'un est à réaction, l'autre à hélice
 
 <details>

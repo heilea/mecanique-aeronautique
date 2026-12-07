@@ -1,0 +1,9 @@
+# Réglages du site GitHub Pages
+title: Mécanique aéronautique
+description: Comprendre un avion « capot ouvert », sans devenir mécano ✈️🔧
+lang: fr
+theme: jekyll-theme-cayman
+
+# Pour que le contenu des réponses cachées (<details>) soit bien mis en forme
+kramdown:
+  parse_block_html: true
