@@ -38,8 +38,8 @@ Pour chaque situation, trouve **ce que c'est** et **ce qu'on fait**, avant de re
 9. Le **feu de navigation gauche** ne s'allume pas (vol de nuit prévu).
 10. Une **bulle d'eau** au fond du gobelet de purge (sur un Cessna, cette fois).
 
-<details>
-<summary>💡 Voir les réponses</summary>
+<details markdown="1">
+<summary markdown="span">💡 Voir les réponses</summary>
 
 1. Un **cache de Pitot** pas retiré → on le **retire** (sinon : vitesse fausse !). (Leçon 15)
 2. Une fuite **hydraulique** (Skydrol) → lunettes, gants, on cherche l'origine et on compare aux tolérances. (Leçon 11)

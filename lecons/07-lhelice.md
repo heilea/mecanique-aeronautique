@@ -76,8 +76,8 @@ Une hélice qui tourne crée un **tourbillon d'air** autour du fuselage, qui vie
 4. Un moteur de bimoteur tombe en panne. Que fait le pilote avec l'hélice, et pourquoi ?
 5. Quel réglage d'une voiture ressemble à l'équilibrage d'une hélice ?
 
-<details>
-<summary>💡 Voir les réponses</summary>
+<details markdown="1">
+<summary markdown="span">💡 Voir les réponses</summary>
 
 1. À un **profil d'aile** (extrados bombé, intrados plus plat).
 2. Parce que le **bout** va beaucoup plus vite que le **pied** : on change l'angle le long de la pale pour que chaque morceau travaille bien.

@@ -4,6 +4,6 @@ description: Comprendre un avion « capot ouvert », sans devenir mécano ✈️
 lang: fr
 theme: jekyll-theme-cayman
 
-# Pour que le contenu des réponses cachées (<details>) soit bien mis en forme
-kramdown:
-  parse_block_html: true
+# Le titre de chaque page s'affiche dans le bandeau : on ne le répète pas en dessous
+titles_from_headings:
+  strip_title: true

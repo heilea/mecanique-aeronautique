@@ -96,8 +96,8 @@ Chaque bosse est **mesurée** et **notée sur une carte** de l'avion. La documen
 4. Un mécano veut savoir s'il y a une fissure sous la peinture, sans décaper. Quelle méthode ?
 5. Pourquoi inspecte-t-on avec soin le plancher sous les toilettes ?
 
-<details>
-<summary>💡 Voir les réponses</summary>
+<details markdown="1">
+<summary markdown="span">💡 Voir les réponses</summary>
 
 1. Le **revêtement** (peau), les **cadres** (côtes) et les **lisses** (renforts en long).
 2. Dans le **caisson**, entre le **longeron avant** et le **longeron arrière**.

@@ -112,8 +112,8 @@ Les grands **capots de soufflante** s'ouvrent comme des **ailes de papillon** �
 5. Quel élément de voiture ressemble le plus au boîtier d'accessoires ?
 6. À l'atterrissage, le moteur tourne-t-il à l'envers quand on met les inverseurs ?
 
-<details>
-<summary>💡 Voir les réponses</summary>
+<details markdown="1">
+<summary markdown="span">💡 Voir les réponses</summary>
 
 1. **Aspirer** (soufflante), **comprimer** (compresseurs), **brûler** (chambre), **détendre / éjecter** (turbines, tuyère).
 2. La **turbine**, via un **arbre** (comme un turbo de voiture).

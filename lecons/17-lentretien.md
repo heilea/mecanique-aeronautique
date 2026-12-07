@@ -98,8 +98,8 @@ Un avion avec **une** pompe à carburant en panne sur deux peut parfois voler, *
 6. Pourquoi les outils sont-ils rangés sur des panneaux à silhouettes ?
 7. Quel document de garage ressemble à l'AMM ?
 
-<details>
-<summary>💡 Voir les réponses</summary>
+<details markdown="1">
+<summary markdown="span">💡 Voir les réponses</summary>
 
 1. **Tour avion** → **visite A** → **visite C** → **grande visite**.
 2. Parce que c'est une pièce à **durée de vie fixe** : la **fatigue** du métal est invisible, et une rupture serait catastrophique.

@@ -98,8 +98,8 @@ Pression : **3 000 psi** (≈ 207 bar) sur l'A320 ; **5 000 psi** (≈ 345 bar) 
 5. Tu entends un « aboiement » sous l'avion pendant le roulage. Que se passe-t-il ?
 6. Un mécano voit une flaque violette sous l'aile. De quoi s'agit-il probablement, et quelle précaution prend-il ?
 
-<details>
-<summary>💡 Voir les réponses</summary>
+<details markdown="1">
+<summary markdown="span">💡 Voir les réponses</summary>
 
 1. Parce qu'un liquide est **incompressible** : la force se transmet **directement**, sans « ressort ». (L'air, lui, se comprime.)
 2. Les **freins** (ou un cric hydraulique).

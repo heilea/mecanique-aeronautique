@@ -74,8 +74,8 @@ Une approche typique d'A320 : 🎙️ *« Flaps 1 »… « Flaps 2 »… « Gear
 4. Que se passerait-il si les volets sortaient d'un seul côté ? Que prévoit le système pour l'éviter ?
 5. Tu regardes une photo d'aile vue de dessous : à quoi servent les « canoës » ?
 
-<details>
-<summary>💡 Voir les réponses</summary>
+<details markdown="1">
+<summary markdown="span">💡 Voir les réponses</summary>
 
 1. Les **becs** au **bord d'attaque** (avant), les **volets** au **bord de fuite** (arrière).
 2. À l'atterrissage on veut de la portance **et** de la traînée (descendre lentement sur une pente). Au décollage on veut surtout de la portance, sans trop freiner l'accélération.

@@ -102,8 +102,8 @@ Et le **freinage automatique** (*autobrake*) sur l'A320 : le pilote choisit **LO
 6. Comment le mécano sait-il qu'il faut changer un frein carbone ?
 7. Quel équipement de voiture a d'abord été inventé pour les avions ?
 
-<details>
-<summary>💡 Voir les réponses</summary>
+<details markdown="1">
+<summary markdown="span">💡 Voir les réponses</summary>
 
 1. L'**azote** = le ressort ; l'**huile** qui passe dans de petits trous = l'amortisseur.
 2. Les **trois trains** sont **sortis et verrouillés**.

@@ -128,8 +128,8 @@
 4. Quel équipement de voiture a d'abord été inventé pour l'avion ?
 5. Quel document remplace la Revue Technique Automobile ?
 
-<details>
-<summary>💡 Voir les réponses</summary>
+<details markdown="1">
+<summary markdown="span">💡 Voir les réponses</summary>
 
 1. Le **turbo** (une turbine qui entraîne un compresseur), avec une chambre de combustion au milieu.
 2. **Non** : il commande les ailerons et la profondeur. Au sol, on dirige avec les **pédales**.

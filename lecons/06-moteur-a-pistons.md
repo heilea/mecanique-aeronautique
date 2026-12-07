@@ -84,8 +84,8 @@ Tu verrais (de l'avant vers l'arrière) :
 5. Il fait 12 °C et très humide. Le moteur perd de la puissance en descente. Que soupçonnes-tu, et que fais-tu ?
 6. Tu vois un avion parqué. As-tu le droit de tourner son hélice à la main « pour voir » ?
 
-<details>
-<summary>💡 Voir les réponses</summary>
+<details markdown="1">
+<summary markdown="span">💡 Voir les réponses</summary>
 
 1. La **combustion** (le 3ᵉ temps).
 2. Pour la **sécurité** : si une magnéto ou une bougie tombe en panne, l'autre continue. Bonus : 2 étincelles brûlent le mélange mieux et plus vite.

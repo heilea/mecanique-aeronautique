@@ -109,8 +109,8 @@ Repères : un Cessna décolle vers **55 kt** (~100 km/h), un A320 vers **145 kt*
 4. Un pilote entend « STALL ». Que se passe-t-il, et que doit-il faire en premier ?
 5. Un avion de ligne vole à 10 km d'altitude quand ses moteurs s'arrêtent. Environ jusqu'où peut-il planer ?
 
-<details>
-<summary>💡 Voir les réponses</summary>
+<details markdown="1">
+<summary markdown="span">💡 Voir les réponses</summary>
 
 1. **Extrados** (dessus) et **intrados** (dessous).
 2. Par **4** (la portance dépend de la vitesse **au carré** : 2² = 4).

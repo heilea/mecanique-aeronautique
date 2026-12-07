@@ -110,8 +110,8 @@ Elles sont **orange vif** pour qu'on les **retrouve** facilement, résistent à 
 6. De quelle couleur sont les boîtes noires, et pourquoi ?
 7. Quel outil de garagiste ressemble au système de maintenance intégré d'un A320 ?
 
-<details>
-<summary>💡 Voir les réponses</summary>
+<details markdown="1">
+<summary markdown="span">💡 Voir les réponses</summary>
 
 1. Le **tube de Pitot** (sous le nez, ouvert vers l'avant) et les **prises statiques** (petits trous sur le côté du fuselage).
 2. Un **baromètre**.

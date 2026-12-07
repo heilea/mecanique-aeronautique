@@ -89,8 +89,8 @@ Il **n'est pas pressurisé** : il vole bas (moins de 3 000 m en général). Le *
 5. Le masque à oxygène sent le brûlé. Faut-il paniquer ?
 6. Pourquoi faut-il faire inspecter le chauffage d'un Cessna ?
 
-<details>
-<summary>💡 Voir les réponses</summary>
+<details markdown="1">
+<summary markdown="span">💡 Voir les réponses</summary>
 
 1. L'air est moins dense → **moins de traînée**, **moins de carburant** ; et on est **au-dessus de la météo**.
 2. À la **vanne de sortie** (*outflow valve*) : c'est elle qui règle la pression.

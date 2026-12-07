@@ -90,8 +90,8 @@ En aviation, il y a deux grandes spécialités de mécanos : **B1** (mécanique,
 5. À quoi sert l'IDG ?
 6. Qu'est-ce que les petites tiges noires au bord de fuite des ailes ?
 
-<details>
-<summary>💡 Voir les réponses</summary>
+<details markdown="1">
+<summary markdown="span">💡 Voir les réponses</summary>
 
 1. **Non** : l'allumage vient des **magnétos**, indépendantes. La batterie alimente encore la radio un moment.
 2. **115 V AC** (400 Hz) et **28 V DC**.

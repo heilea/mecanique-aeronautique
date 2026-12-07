@@ -33,8 +33,8 @@
 10. On compte la vie d'un avion surtout en…<br>
     A) années · B) kilomètres · C) heures de vol et cycles
 
-<details>
-<summary>✅ Corrections partie 1</summary>
+<details markdown="1">
+<summary markdown="span">✅ Corrections partie 1</summary>
 
 | # | Réponse | À relire |
 |---|---|---|
@@ -75,8 +75,8 @@
 20. L'**APU** fournit…<br>
     A) de la poussée pour décoller · B) de l'électricité et de l'air comprimé · C) du carburant de secours
 
-<details>
-<summary>✅ Corrections partie 2</summary>
+<details markdown="1">
+<summary markdown="span">✅ Corrections partie 2</summary>
 
 | # | Réponse | À relire |
 |---|---|---|
@@ -125,8 +125,8 @@
 34. Le feu **rouge clignotant** sur le fuselage (beacon) signifie…<br>
     A) « mes moteurs tournent » · B) « je vais atterrir » · C) « j'ai une panne »
 
-<details>
-<summary>✅ Corrections partie 3</summary>
+<details markdown="1">
+<summary markdown="span">✅ Corrections partie 3</summary>
 
 | # | Réponse | À relire |
 |---|---|---|
@@ -163,8 +163,8 @@
 40. La principale différence entre un **ATR 42** et un **ATR 72** :<br>
     A) des moteurs totalement différents · B) la longueur et le nombre de places · C) l'un est à réaction, l'autre à hélice
 
-<details>
-<summary>✅ Corrections partie 4</summary>
+<details markdown="1">
+<summary markdown="span">✅ Corrections partie 4</summary>
 
 | # | Réponse | À relire |
 |---|---|---|
@@ -205,8 +205,8 @@ Ici, pas de choix multiple : réponds avec tes mots, puis compare avec la correc
 
 **S5.** Un hiver humide, à +10 °C, un pilote de **Cessna** sent son moteur perdre de la puissance pendant une longue descente. Que soupçonnes-tu, et que doit-il faire ?
 
-<details>
-<summary>✅ Corrections des situations</summary>
+<details markdown="1">
+<summary markdown="span">✅ Corrections des situations</summary>
 
 **S1.** L'avion **plane** (finesse ~17 → environ **170 km**) ([L2](02-pourquoi-ca-vole.md)). L'**éolienne de secours** (RAT) sort : elle fait tourner une pompe du circuit **Bleu**, qui entraîne le **générateur de secours** ([L11](11-lhydraulique.md), [L12](12-lelectricite.md)). Les **batteries** tiennent le temps qu'elle se déploie, et les pilotes peuvent tenter de démarrer l'**APU** ([L9](09-turbopropulseur-et-apu.md)) et de rallumer les moteurs.
 

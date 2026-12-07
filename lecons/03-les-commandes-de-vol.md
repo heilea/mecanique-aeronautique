@@ -79,8 +79,8 @@ Et tout est **en double ou en triple** : plusieurs ordinateurs, plusieurs circui
 5. Quel est le nom anglais des commandes électriques de l'A320 ?
 6. **Situation** 🧑‍🔧 : un mécano vient de changer un câble d'aileron. Que doit-il absolument faire vérifier avant de rendre l'avion ?
 
-<details>
-<summary>💡 Voir les réponses</summary>
+<details markdown="1">
+<summary markdown="span">💡 Voir les réponses</summary>
 
 1. Le nez **descend** : c'est le **tangage**.
 2. Les **ailerons** (on incline l'avion), avec un peu de palonnier pour coordonner.

@@ -81,8 +81,8 @@ Sans regarder le tableau :
 4. Tu es assis dans l'avion, côté hublot, à droite. Tu es côté bâbord ou tribord ?
 5. **Bonus 👀** : la prochaine fois que tu vois un avion (photo, aéroport, film), essaie d'identifier : winglets, pylône, train avant, dérive.
 
-<details>
-<summary>💡 Voir les réponses</summary>
+<details markdown="1">
+<summary markdown="span">💡 Voir les réponses</summary>
 
 1. La **dérive** 🦈 (avec, à l'arrière, la **gouverne de direction**).
 2. Dans les **ailes** (et un réservoir central sous le fuselage, entre les ailes).

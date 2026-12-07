@@ -91,8 +91,8 @@ Un **petit réacteur** caché dans la **queue** de l'avion de ligne. Il ne pouss
 5. Sur un hélico, quelle commande fait monter l'appareil ?
 6. Un ATR au parking a un moteur qui tourne mais une hélice immobile. Panne ?
 
-<details>
-<summary>💡 Voir les réponses</summary>
+<details markdown="1">
+<summary markdown="span">💡 Voir les réponses</summary>
 
 1. Le même **cœur** (générateur de gaz) : comprimer, brûler, détendre dans une turbine.
 2. Parce que la turbine tourne **beaucoup trop vite** pour une hélice : le réducteur ralentit la rotation.

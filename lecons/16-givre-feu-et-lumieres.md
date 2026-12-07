@@ -98,8 +98,8 @@ Dans la cabine : le **balisage lumineux au sol** (qui mène aux sorties dans la 
 6. De quelle couleur est le feu au bout de l'aile droite ?
 7. Le beacon de l'avion d'à côté s'allume. Que doit faire l'agent de piste ?
 
-<details>
-<summary>💡 Voir les réponses</summary>
+<details markdown="1">
+<summary markdown="span">💡 Voir les réponses</summary>
 
 1. Elle **change la forme** de l'aile : moins de portance, plus de traînée, **décrochage plus tôt**.
 2. Une goutte d'eau **encore liquide sous 0 °C**, qui **gèle instantanément** au contact de l'avion.

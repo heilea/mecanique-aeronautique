@@ -95,8 +95,8 @@ L'**A320** ne peut **pas** : en cas de retour imprévu, il tourne pour brûler d
 5. Pourquoi un Cessna n'a-t-il pas besoin de pompe pour alimenter son moteur ?
 6. Lors de la purge, tu vois une grosse bulle transparente au fond du gobelet. C'est quoi ?
 
-<details>
-<summary>💡 Voir les réponses</summary>
+<details markdown="1">
+<summary markdown="span">💡 Voir les réponses</summary>
 
 1. **AVGAS 100LL** (moteur à pistons) pour le Cessna ; **Jet A-1** (kérosène) pour l'ATR, qui a des **turbines**.
 2. Pour qu'il **ne rentre pas** dans le réservoir d'un avion à pistons (éviter de mettre du kérosène dans un moteur essence).
