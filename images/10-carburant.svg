@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" font-family="Segoe UI, -apple-system, Arial, sans-serif">
+  <rect width="780" height="400" rx="20" fill="#FFF7EC"/>
+  <text x="390" y="34" font-size="22" fill="#2B2B3C" text-anchor="middle" font-weight="bold">Où est le carburant d'un A320 ? ⛽</text>
+  <path d="M372 175 L100 245 L100 262 L372 245 Z" fill="#E8EEF7" stroke="#2B2B3C" stroke-width="2"/>
+<path d="M368 182 L232 216 L232 251 L368 240 Z" fill="#FFC83D" />
+<path d="M228 217 L152 236 L152 257 L228 251 Z" fill="#F2C94C" opacity="0.75"/>
+<path d="M148 237 L110 247 L110 259 L148 257 Z" fill="#C9D3E3" />
+<path d="M408 175 L680 245 L680 262 L408 245 Z" fill="#E8EEF7" stroke="#2B2B3C" stroke-width="2"/>
+<path d="M412 182 L548 216 L548 251 L412 240 Z" fill="#FFC83D" />
+<path d="M552 217 L628 236 L628 257 L552 251 Z" fill="#F2C94C" opacity="0.75"/>
+<path d="M632 237 L670 247 L670 259 L632 257 Z" fill="#C9D3E3" />
+<path d="M390 56 C404 56 410 80 410 110 L410 330 L398 362 L382 362 L370 330 L370 110 C370 80 376 56 390 56 Z" fill="#F4F7FB" stroke="#2B2B3C" stroke-width="2.5"/>
+<rect x="372" y="180" width="36" height="62" rx="4" fill="#F2994A"/>
+<path d="M290 178 L314 178 L314 232 L290 232 Z" fill="#9B51E0" stroke="#2B2B3C" stroke-width="1.5"/>
+<path d="M490 178 L466 178 L466 232 L490 232 Z" fill="#9B51E0" stroke="#2B2B3C" stroke-width="1.5"/>
+<g stroke="#EB5757" stroke-width="3" fill="none"><path d="M336 224 L314 214"/><path d="M444 224 L466 214"/><path d="M336 224 L336 272 L444 272 L444 224" stroke-dasharray="6 4"/></g>
+<path d="M378 263 L402 281 L402 263 L378 281 Z" fill="#fff" stroke="#EB5757" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="336" cy="224" r="7" fill="#2F80ED" stroke="#fff" stroke-width="1.5"/>
+<circle cx="444" cy="224" r="7" fill="#2F80ED" stroke="#fff" stroke-width="1.5"/>
+<circle cx="382" cy="226" r="7" fill="#2F80ED" stroke="#fff" stroke-width="1.5"/>
+<circle cx="398" cy="226" r="7" fill="#2F80ED" stroke="#fff" stroke-width="1.5"/>
+<circle cx="540" cy="238" r="7" fill="#27AE60" stroke="#2B2B3C" stroke-width="1.5"/>
+  <g font-size="13" fill="#2B2B3C">
+ <g stroke="#555" stroke-width="1.2">
+  <line x1="200" y1="150" x2="300" y2="226"/>
+  <line x1="120" y1="300" x2="190" y2="246"/>
+  <line x1="60" y1="222" x2="126" y2="250"/>
+  <line x1="480" y1="104" x2="404" y2="196"/>
+  <line x1="300" y1="110" x2="302" y2="176"/>
+  <line x1="560" y1="300" x2="542" y2="246"/>
+  <line x1="330" y1="330" x2="384" y2="278"/>
+ </g>
+ <text x="110" y="132" font-weight="bold" fill="#C99A00">Réservoir intérieur</text><text x="110" y="148" font-size="12" fill="#555">≈ 6 900 L par aile</text>
+ <text x="40" y="316" font-weight="bold" fill="#C99A00">Réservoir extérieur</text><text x="40" y="332" font-size="12" fill="#555">≈ 900 L par aile</text>
+ <text x="18" y="206" font-weight="bold" fill="#7D8794">Réservoir de</text><text x="18" y="220" font-weight="bold" fill="#7D8794">mise à l'air</text>
+ <text x="440" y="74" font-weight="bold" fill="#F2994A">Réservoir central</text><text x="440" y="90" font-size="12" fill="#555">≈ 8 200 L, utilisé en 1ᵉʳ</text>
+ <text x="246" y="96" font-weight="bold" fill="#9B51E0">Moteur 1</text>
+ <text x="490" y="316" font-weight="bold" fill="#27AE60">Prise de remplissage</text><text x="490" y="332" font-size="12" fill="#555">sous l'aile droite</text>
+ <text x="190" y="346" font-weight="bold" fill="#EB5757">Vanne d'intercommunication</text><text x="190" y="362" font-size="12" fill="#555">(crossfeed) : un réservoir peut</text><text x="190" y="376" font-size="12" fill="#555">alimenter l'autre moteur</text>
+</g>
+<g font-size="13" fill="#2B2B3C">
+ <rect x="600" y="104" width="164" height="132" rx="12" fill="#fff" stroke="#E2D3BE" stroke-width="2"/>
+ <circle cx="618" cy="128" r="7" fill="#2F80ED"/><text x="632" y="133">pompe électrique</text>
+ <line x1="611" y1="156" x2="627" y2="156" stroke="#EB5757" stroke-width="3"/><text x="632" y="161">vers le moteur</text>
+ <text x="612" y="190" font-weight="bold">Total ≈ 24 000 L</text>
+ <text x="612" y="208" font-size="12" fill="#555">≈ 19 tonnes de</text>
+ <text x="612" y="224" font-size="12" fill="#555">kérosène</text>
+</g>
+</svg>

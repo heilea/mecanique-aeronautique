@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Segoe UI, -apple-system, Arial, sans-serif">
+  <rect width="800" height="420" rx="20" fill="#FFF7EC"/>
+  <text x="400" y="34" font-size="22" fill="#2B2B3C" text-anchor="middle" font-weight="bold">Lumières, antigivrage et protection incendie 💡🧊🧯</text>
+  <!-- phares d'atterrissage -->
+  <path d="M296 176 L262 88 L300 96 Z" fill="#FFE7A8" opacity="0.8"/>
+  <path d="M364 176 L398 88 L360 96 Z" fill="#FFE7A8" opacity="0.8"/>
+  <!-- ailes -->
+  <path d="M308 165 L80 232 L80 250 L308 218 Z" fill="#E8EEF7" stroke="#2B2B3C" stroke-width="2"/>
+  <path d="M352 165 L580 232 L580 250 L352 218 Z" fill="#E8EEF7" stroke="#2B2B3C" stroke-width="2"/>
+  <path d="M320 318 L250 346 L250 358 L320 348 Z" fill="#E8EEF7" stroke="#2B2B3C" stroke-width="1.5"/>
+  <path d="M340 318 L410 346 L410 358 L340 348 Z" fill="#E8EEF7" stroke="#2B2B3C" stroke-width="1.5"/>
+  <!-- fuselage -->
+  <path d="M330 58 C346 58 352 82 352 112 L350 318 L338 360 L322 360 L310 318 L308 112 C308 82 314 58 330 58 Z" fill="#F4F7FB" stroke="#2B2B3C" stroke-width="2.5"/>
+  <!-- antigivrage (bleu clair) -->
+  <g stroke="#38C6F4" stroke-width="7" stroke-linecap="round">
+    <line x1="206" y1="195" x2="104" y2="225"/>
+    <line x1="454" y1="195" x2="556" y2="225"/>
+  </g>
+  <path d="M319 82 Q330 74 341 82" fill="none" stroke="#38C6F4" stroke-width="6"/>
+  <circle cx="312" cy="104" r="4" fill="#38C6F4"/><circle cx="348" cy="104" r="4" fill="#38C6F4"/>
+  <!-- moteurs -->
+  <rect x="226" y="176" width="26" height="50" rx="6" fill="#9B51E0"/>
+  <rect x="408" y="176" width="26" height="50" rx="6" fill="#9B51E0"/>
+  <line x1="227" y1="178" x2="251" y2="178" stroke="#38C6F4" stroke-width="5"/>
+  <line x1="409" y1="178" x2="433" y2="178" stroke="#38C6F4" stroke-width="5"/>
+  <text x="239" y="212" font-size="15" text-anchor="middle">🧯</text>
+  <text x="421" y="212" font-size="15" text-anchor="middle">🧯</text>
+  <text x="330" y="346" font-size="13" text-anchor="middle">🧯</text>
+  <!-- feux -->
+  <circle cx="84" cy="241" r="9" fill="#EB5757" stroke="#fff" stroke-width="2"/>
+  <circle cx="576" cy="241" r="9" fill="#27AE60" stroke="#fff" stroke-width="2"/>
+  <circle cx="330" cy="364" r="7" fill="#fff" stroke="#2B2B3C" stroke-width="2"/>
+  <circle cx="330" cy="200" r="8" fill="#EB5757"/>
+  <circle cx="330" cy="200" r="14" fill="none" stroke="#EB5757" stroke-width="2" stroke-dasharray="3 3"/>
+  <text x="70" y="270" font-size="16">✨</text>
+  <text x="574" y="270" font-size="16">✨</text>
+  <!-- étiquettes -->
+  <g font-size="12" fill="#2B2B3C">
+    <text x="30" y="214" font-weight="bold" fill="#EB5757">ROUGE</text><text x="30" y="228" fill="#555">à gauche</text>
+    <text x="600" y="214" font-weight="bold" fill="#27AE60" text-anchor="end">VERT</text><text x="600" y="228" fill="#555" text-anchor="end">à droite</text>
+    <text x="345" y="384" font-weight="bold">BLANC à l'arrière</text>
+    <text x="348" y="236" font-weight="bold" fill="#EB5757">Beacon</text>
+    <text x="236" y="80" fill="#C99A00" font-weight="bold">Phares</text>
+    <text x="50" y="290" fill="#555">strobes</text>
+  </g>
+  <!-- légende -->
+  <g font-size="12" fill="#2B2B3C">
+    <rect x="606" y="54" width="182" height="352" rx="12" fill="#fff" stroke="#E2D3BE" stroke-width="2"/>
+    <text x="618" y="76" font-size="14" font-weight="bold">💡 Les feux</text>
+    <text x="618" y="96"><tspan fill="#EB5757" font-weight="bold">●</tspan> rouge / <tspan fill="#27AE60" font-weight="bold">●</tspan> vert / blanc :</text>
+    <text x="618" y="111" fill="#555">feux de position (savoir</text>
+    <text x="618" y="125" fill="#555">dans quel sens va l'avion)</text>
+    <text x="618" y="145"><tspan fill="#EB5757" font-weight="bold">Beacon</tspan> rouge clignotant :</text>
+    <text x="618" y="160" fill="#555">« mes moteurs tournent ! »</text>
+    <text x="618" y="180">✨ <tspan font-weight="bold">Strobes</tspan> : flashs blancs,</text>
+    <text x="618" y="195" fill="#555">sur la piste et en vol</text>
+    <text x="618" y="226" font-size="14" font-weight="bold">🧊 L'antigivrage</text>
+    <line x1="620" y1="243" x2="644" y2="243" stroke="#38C6F4" stroke-width="6"/><text x="650" y="247">en bleu clair :</text>
+    <text x="618" y="264" fill="#555">ailes et entrées moteur</text>
+    <text x="618" y="278" fill="#555">➜ air chaud ;</text>
+    <text x="618" y="292" fill="#555">pare-brise et sondes</text>
+    <text x="618" y="306" fill="#555">➜ électrique</text>
+    <text x="618" y="336" font-size="14" font-weight="bold">🧯 Le feu</text>
+    <text x="618" y="356" fill="#555">moteurs et APU : détecteurs</text>
+    <text x="618" y="370" fill="#555">+ extincteurs. Soutes et</text>
+    <text x="618" y="384" fill="#555">toilettes : détecteurs de</text>
+    <text x="618" y="398" fill="#555">fumée</text>
+  </g>
+</svg>

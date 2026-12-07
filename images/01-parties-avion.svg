@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="Segoe UI, -apple-system, Arial, sans-serif">
+  <rect width="760" height="340" rx="20" fill="#FFF7EC"/>
+  <text x="380" y="34" font-size="22" fill="#2B2B3C" text-anchor="middle" font-weight="bold">L'avion de ligne, vu de côté 🔎</text>
+  <line x1="30" y1="266" x2="730" y2="266" stroke="#C9B8A0" stroke-width="3"/>
+  <!-- dérive + gouverne de direction -->
+  <path d="M555 147 L600 62 L622 62 L630 140 Z" fill="#2F80ED"/>
+  <path d="M622 62 L636 62 L644 138 L630 140 Z" fill="#EB5757"/>
+  <!-- fuselage -->
+  <path d="M80 172 C80 152 100 146 130 146 L540 146 L650 134 L650 158 L560 196 L130 196 C100 196 80 192 80 172 Z" fill="#E8EEF7" stroke="#2B2B3C" stroke-width="2.5"/>
+  <path d="M80 172 C80 158 88 150 104 148 L104 196 C88 194 80 186 80 172 Z" fill="#B7C3D6"/>
+  <path d="M106 160 L124 152 L142 152 L142 161 Z" fill="#2B2B3C"/>
+  <line x1="170" y1="162" x2="520" y2="162" stroke="#5B8BD0" stroke-width="7" stroke-dasharray="7 9"/>
+  <rect x="150" y="151" width="13" height="34" rx="3" fill="none" stroke="#2B2B3C" stroke-width="1.5"/>
+  <!-- stabilisateur -->
+  <path d="M588 150 L668 140 L672 147 L598 160 Z" fill="#27AE60"/>
+  <path d="M650 143 L670 140 L672 147 L654 150 Z" fill="#1E8449"/>
+  <!-- aile -->
+  <path d="M270 184 L430 178 L440 188 L280 196 Z" fill="#FFC83D" stroke="#2B2B3C" stroke-width="1.5"/>
+  <!-- pylône + moteur -->
+  <rect x="300" y="186" width="44" height="14" fill="#9AA5B1"/>
+  <rect x="246" y="196" width="112" height="42" rx="19" fill="#9B51E0"/>
+  <ellipse cx="252" cy="217" rx="8" ry="19" fill="#4A2370"/>
+  <!-- trains -->
+  <line x1="132" y1="196" x2="132" y2="246" stroke="#2B2B3C" stroke-width="5"/>
+  <circle cx="132" cy="254" r="11" fill="#2B2B3C"/>
+  <line x1="380" y1="196" x2="380" y2="244" stroke="#2B2B3C" stroke-width="6"/>
+  <circle cx="368" cy="253" r="13" fill="#2B2B3C"/>
+  <circle cx="392" cy="253" r="13" fill="#2B2B3C"/>
+  <!-- APU -->
+  <circle cx="648" cy="146" r="5" fill="#EB5757"/>
+  <!-- étiquettes -->
+  <g font-size="14" fill="#2B2B3C" stroke-linecap="round">
+    <g stroke="#555" stroke-width="1.5">
+      <line x1="62" y1="118" x2="88" y2="164"/>
+      <line x1="150" y1="104" x2="128" y2="150"/>
+      <line x1="330" y1="110" x2="330" y2="144"/>
+      <line x1="470" y1="226" x2="425" y2="190"/>
+      <line x1="232" y1="290" x2="268" y2="236"/>
+      <line x1="92" y1="296" x2="126" y2="262"/>
+      <line x1="430" y1="296" x2="398" y2="264"/>
+      <line x1="520" y1="72" x2="590" y2="96"/>
+      <line x1="680" y1="64" x2="638" y2="90"/>
+      <line x1="650" y1="216" x2="636" y2="154"/>
+      <line x1="700" y1="168" x2="652" y2="148"/>
+    </g>
+    <text x="30" y="112">Nez / radôme 📡</text>
+    <text x="128" y="98">Cockpit 👨‍✈️</text>
+    <text x="300" y="104">Fuselage</text>
+    <text x="440" y="240">Aile (pleine de ⛽)</text>
+    <text x="150" y="306">Moteur sous son pylône</text>
+    <text x="40" y="312">Train avant</text>
+    <text x="400" y="312">Train principal</text>
+    <text x="440" y="66">Dérive 🦈</text>
+    <text x="648" y="44">Gouverne de</text>
+    <text x="648" y="60">direction</text>
+    <text x="606" y="232">Stabilisateur</text>
+    <text x="606" y="248" font-size="12" fill="#555">(plan horizontal)</text>
+    <text x="680" y="184">APU 🔋</text>
+  </g>
+</svg>

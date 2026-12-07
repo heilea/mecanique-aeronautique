@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Segoe UI, -apple-system, Arial, sans-serif">
+  <rect width="800" height="420" rx="20" fill="#FFF7EC"/>
+  <defs><marker id="k" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="7" refY="7" orient="auto"><path d="M0 0 L14 7 L0 14 z" fill="#2B2B3C"/></marker></defs>
+  <text x="400" y="34" font-size="22" fill="#2B2B3C" text-anchor="middle" font-weight="bold">L'escalier de l'entretien d'un avion de ligne 🪜</text>
+  <text x="400" y="58" font-size="13" fill="#555" text-anchor="middle">Plus on monte, plus c'est rare… et plus on démonte ! (chiffres typiques d'un A320)</text>
+  <line x1="60" y1="86" x2="560" y2="86" stroke="#2B2B3C" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#k)" opacity="0.5"/>
+  <text x="60" y="78" font-size="12" fill="#555">de plus en plus profond</text>
+  <rect x="22" y="240" width="142" height="140" rx="12" fill="#fff" stroke="#27AE60" stroke-width="3"/>
+<rect x="22" y="240" width="142" height="34" rx="12" fill="#27AE60"/><rect x="22" y="260" width="142" height="14" fill="#27AE60"/>
+<text x="93.0" y="263" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">👀 Tour avion</text>
+<text x="93.0" y="296" font-size="12" fill="#2B2B3C" text-anchor="middle">avant chaque vol</text>
+<text x="93.0" y="312" font-size="12" fill="#2B2B3C" text-anchor="middle" font-weight="bold">~10-30 min</text>
+<text x="93.0" y="332" font-size="12" fill="#555" text-anchor="middle">⏱️ pilote ou mécano</text>
+<text x="93.0" y="346" font-size="12" fill="#27AE60" text-anchor="middle">🚗 le coup d'œil</text>
+<text x="93.0" y="362" font-size="12" fill="#27AE60" text-anchor="middle">aux pneus</text>
+<rect x="174" y="210" width="142" height="170" rx="12" fill="#fff" stroke="#2F80ED" stroke-width="3"/>
+<rect x="174" y="210" width="142" height="34" rx="12" fill="#2F80ED"/><rect x="174" y="230" width="142" height="14" fill="#2F80ED"/>
+<text x="245.0" y="233" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">🔦 Journalière</text>
+<text x="245.0" y="266" font-size="12" fill="#2B2B3C" text-anchor="middle">visite rapide</text>
+<text x="245.0" y="282" font-size="12" fill="#2B2B3C" text-anchor="middle" font-weight="bold">tous les 1-2 jours</text>
+<text x="245.0" y="302" font-size="12" fill="#555" text-anchor="middle">⏱️ ~1-2 h</text>
+<text x="245.0" y="346" font-size="12" fill="#2F80ED" text-anchor="middle">🚗 vérifier les</text>
+<text x="245.0" y="362" font-size="12" fill="#2F80ED" text-anchor="middle">niveaux</text>
+<rect x="326" y="176" width="142" height="204" rx="12" fill="#fff" stroke="#9B51E0" stroke-width="3"/>
+<rect x="326" y="176" width="142" height="34" rx="12" fill="#9B51E0"/><rect x="326" y="196" width="142" height="14" fill="#9B51E0"/>
+<text x="397.0" y="199" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">🔧 Visite A</text>
+<text x="397.0" y="232" font-size="12" fill="#2B2B3C" text-anchor="middle">~toutes les</text>
+<text x="397.0" y="248" font-size="12" fill="#2B2B3C" text-anchor="middle" font-weight="bold">750 h de vol</text>
+<text x="397.0" y="268" font-size="12" fill="#555" text-anchor="middle">⏱️ 1 nuit</text>
+<text x="397.0" y="346" font-size="12" fill="#9B51E0" text-anchor="middle">🚗 la vidange</text>
+<text x="397.0" y="362" font-size="12" fill="#9B51E0" text-anchor="middle"></text>
+<rect x="478" y="140" width="142" height="240" rx="12" fill="#fff" stroke="#F2994A" stroke-width="3"/>
+<rect x="478" y="140" width="142" height="34" rx="12" fill="#F2994A"/><rect x="478" y="160" width="142" height="14" fill="#F2994A"/>
+<text x="549.0" y="163" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">🛠️ Visite C</text>
+<text x="549.0" y="196" font-size="12" fill="#2B2B3C" text-anchor="middle">tous les ~2 ans</text>
+<text x="549.0" y="212" font-size="12" fill="#2B2B3C" text-anchor="middle" font-weight="bold">1 à 3 semaines</text>
+<text x="549.0" y="232" font-size="12" fill="#555" text-anchor="middle">⏱️ en hangar</text>
+<text x="549.0" y="346" font-size="12" fill="#F2994A" text-anchor="middle">🚗 la grosse</text>
+<text x="549.0" y="362" font-size="12" fill="#F2994A" text-anchor="middle">révision</text>
+<rect x="630" y="104" width="142" height="276" rx="12" fill="#fff" stroke="#EB5757" stroke-width="3"/>
+<rect x="630" y="104" width="142" height="34" rx="12" fill="#EB5757"/><rect x="630" y="124" width="142" height="14" fill="#EB5757"/>
+<text x="701.0" y="127" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">🏗️ Grande visite</text>
+<text x="701.0" y="160" font-size="12" fill="#2B2B3C" text-anchor="middle">tous les ~6-12 ans</text>
+<text x="701.0" y="176" font-size="12" fill="#2B2B3C" text-anchor="middle" font-weight="bold">1 à 2 mois</text>
+<text x="701.0" y="196" font-size="12" fill="#555" text-anchor="middle">⏱️ avion démonté</text>
+<text x="701.0" y="346" font-size="12" fill="#EB5757" text-anchor="middle">🚗 une</text>
+<text x="701.0" y="362" font-size="12" fill="#EB5757" text-anchor="middle">restauration !</text>
+  <text x="400" y="404" font-size="12" fill="#2B2B3C" text-anchor="middle">Tout est écrit dans un <tspan font-weight="bold">programme d'entretien</tspan> approuvé par les autorités, et chaque tâche faite est <tspan font-weight="bold">signée</tspan> ✍️</text>
+</svg>

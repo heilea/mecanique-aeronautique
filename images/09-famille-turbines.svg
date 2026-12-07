@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 420" font-family="Segoe UI, -apple-system, Arial, sans-serif">
+  <rect width="780" height="420" rx="20" fill="#FFF7EC"/>
+  <defs>
+    <marker id="k" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="7" refY="7" orient="auto"><path d="M0 0 L14 7 L0 14 z" fill="#2B2B3C"/></marker>
+  </defs>
+  <text x="390" y="34" font-size="22" fill="#2B2B3C" text-anchor="middle" font-weight="bold">La famille des turbines : un même cœur, 4 métiers 👨‍👩‍👧‍👦</text>
+  <!-- coeur -->
+  <rect x="280" y="160" width="220" height="104" rx="18" fill="#F2994A" stroke="#2B2B3C" stroke-width="2"/>
+  <text x="390" y="190" font-size="16" fill="#fff" text-anchor="middle" font-weight="bold">Le cœur 🔥</text>
+  <text x="390" y="214" font-size="13" fill="#fff" text-anchor="middle">comprimer ➜ brûler ➜ détendre</text>
+  <text x="390" y="236" font-size="12" fill="#FFF2E0" text-anchor="middle">(le « générateur de gaz »)</text>
+  <text x="390" y="254" font-size="12" fill="#FFF2E0" text-anchor="middle">+ une turbine qui récupère l'énergie</text>
+  <!-- flèches -->
+  <g stroke="#2B2B3C" stroke-width="3" marker-end="url(#k)">
+    <line x1="290" y1="168" x2="246" y2="140"/>
+    <line x1="490" y1="168" x2="534" y2="140"/>
+    <line x1="290" y1="256" x2="246" y2="284"/>
+    <line x1="490" y1="256" x2="534" y2="284"/>
+  </g>
+  <!-- 4 boites -->
+  <g font-size="13" fill="#2B2B3C">
+    <rect x="24" y="62" width="222" height="112" rx="14" fill="#fff" stroke="#2F80ED" stroke-width="3"/>
+    <text x="40" y="90" font-size="16" font-weight="bold" fill="#2F80ED">✈️ Turboréacteur</text>
+    <text x="40" y="112">+ une grosse <tspan font-weight="bold">soufflante</tspan></text>
+    <text x="40" y="132">➜ poussée par jet d'air</text>
+    <text x="40" y="158" font-size="12" fill="#555">A320, Boeing 737, 787…</text>
+
+    <rect x="534" y="62" width="222" height="112" rx="14" fill="#fff" stroke="#27AE60" stroke-width="3"/>
+    <text x="550" y="90" font-size="16" font-weight="bold" fill="#27AE60">🛩️ Turbopropulseur</text>
+    <text x="550" y="112">+ <tspan font-weight="bold">réducteur</tspan> + <tspan font-weight="bold">hélice</tspan></text>
+    <text x="550" y="132">➜ l'hélice tire l'avion</text>
+    <text x="550" y="158" font-size="12" fill="#555">ATR 72, Dash 8, A400M…</text>
+
+    <rect x="24" y="270" width="222" height="112" rx="14" fill="#fff" stroke="#9B51E0" stroke-width="3"/>
+    <text x="40" y="298" font-size="16" font-weight="bold" fill="#9B51E0">🚁 Turbomoteur</text>
+    <text x="40" y="320">+ <tspan font-weight="bold">réducteur</tspan> + <tspan font-weight="bold">rotor</tspan></text>
+    <text x="40" y="340">➜ le rotor soulève l'hélico</text>
+    <text x="40" y="366" font-size="12" fill="#555">Écureuil, Dauphin, Super Puma…</text>
+
+    <rect x="534" y="270" width="222" height="112" rx="14" fill="#fff" stroke="#EB5757" stroke-width="3"/>
+    <text x="550" y="298" font-size="16" font-weight="bold" fill="#EB5757">🔋 APU</text>
+    <text x="550" y="320">+ <tspan font-weight="bold">génératrice</tspan> ⚡ + <tspan font-weight="bold">air</tspan> 💨</text>
+    <text x="550" y="340">➜ ne fait pas avancer l'avion !</text>
+    <text x="550" y="366" font-size="12" fill="#555">dans la queue des avions de ligne</text>
+  </g>
+  <text x="390" y="404" font-size="13" fill="#555" text-anchor="middle">Seule change la façon d'utiliser l'énergie récupérée par la turbine</text>
+</svg>

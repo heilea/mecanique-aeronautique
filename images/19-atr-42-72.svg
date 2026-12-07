@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="Segoe UI, -apple-system, Arial, sans-serif">
+  <rect width="800" height="440" rx="20" fill="#FFF7EC"/>
+  <text x="400" y="32" font-size="22" fill="#2B2B3C" text-anchor="middle" font-weight="bold">ATR 72 et ATR 42 : la même famille, deux tailles 👨‍👦</text>
+  <path d="M499 130 L544 74 L580 74 L600 124 Z" fill="#2F80ED"/>
+  <path d="M524 74 L597 74 L597 68 L533 68 Z" fill="#27AE60"/>
+  <rect x="524" y="68" width="7" height="6" fill="#2B2B3C"/>
+  <path d="M40 154 C40 136 58 130 84 130 L488 130 L600 123 L600 132 L527 170 L84 170 C54 170 40 164 40 154 Z" fill="#F4F7FB" stroke="#2B2B3C" stroke-width="2.2"/>
+  <path d="M48 147 L64 138 L80 138 L80 146 Z" fill="#2B2B3C"/>
+  <line x1="152" y1="152" x2="443" y2="152" stroke="#5B8BD0" stroke-width="6" stroke-dasharray="5 9"/>
+  <path d="M264 168 Q309 186 359 168 Z" fill="#C9D3E3" stroke="#2B2B3C" stroke-width="1.5"/>
+  <circle cx="314" cy="190" r="9" fill="#2B2B3C"/>
+  <line x1="82" y1="170" x2="82" y2="184" stroke="#2B2B3C" stroke-width="4"/><circle cx="82" cy="191" r="7" fill="#2B2B3C"/>
+  <rect x="107" y="135" width="18" height="28" rx="3" fill="none" stroke="#F2994A" stroke-width="2.5"/>
+  <rect x="457" y="135" width="13" height="28" rx="3" fill="none" stroke="#27AE60" stroke-width="2.5"/>
+  <path d="M214 124 L303 124 Q337 130 320 140 L214 140 Q208 132 214 124 Z" fill="#9B51E0" stroke="#2B2B3C" stroke-width="1.2"/>
+  <path d="M242 130 L337 130 L328 121 L250 121 Z" fill="#FFC83D" stroke="#2B2B3C" stroke-width="1.5"/>
+  <rect x="242" y="121" width="7" height="9" fill="#2B2B3C"/>
+  <ellipse cx="209" cy="132" rx="5" ry="40" fill="#7D8794" opacity="0.55"/>
+  <path d="M214 125 Q202 132 214 139 Z" fill="#2B2B3C"/>
+  <line x1="522" y1="162" x2="522" y2="198" stroke="#EB5757" stroke-width="4" stroke-dasharray="5 3"/>
+  <line x1="30" y1="200" x2="620" y2="200" stroke="#C9B8A0" stroke-width="2"/>
+  <path d="M423 342 L460 286 L491 286 L507 336 Z" fill="#2F80ED"/>
+  <path d="M444 286 L505 286 L505 280 L451 280 Z" fill="#27AE60"/>
+  <rect x="444" y="280" width="7" height="6" fill="#2B2B3C"/>
+  <path d="M40 366 C40 348 58 342 84 342 L414 342 L507 335 L507 344 L446 382 L84 382 C54 382 40 376 40 366 Z" fill="#F4F7FB" stroke="#2B2B3C" stroke-width="2.2"/>
+  <path d="M48 359 L64 350 L80 350 L80 358 Z" fill="#2B2B3C"/>
+  <line x1="133" y1="364" x2="376" y2="364" stroke="#5B8BD0" stroke-width="6" stroke-dasharray="5 9"/>
+  <path d="M227 380 Q264 398 306 380 Z" fill="#C9D3E3" stroke="#2B2B3C" stroke-width="1.5"/>
+  <circle cx="269" cy="402" r="9" fill="#2B2B3C"/>
+  <line x1="75" y1="382" x2="75" y2="396" stroke="#2B2B3C" stroke-width="4"/><circle cx="75" cy="403" r="7" fill="#2B2B3C"/>
+  <rect x="96" y="347" width="18" height="28" rx="3" fill="none" stroke="#F2994A" stroke-width="2.5"/>
+  <rect x="388" y="347" width="13" height="28" rx="3" fill="none" stroke="#27AE60" stroke-width="2.5"/>
+  <path d="M185 336 L259 336 Q288 342 274 352 L185 352 Q180 344 185 336 Z" fill="#9B51E0" stroke="#2B2B3C" stroke-width="1.2"/>
+  <path d="M208 342 L288 342 L281 333 L215 333 Z" fill="#FFC83D" stroke="#2B2B3C" stroke-width="1.5"/>
+  <rect x="208" y="333" width="7" height="9" fill="#2B2B3C"/>
+  <ellipse cx="181" cy="344" rx="5" ry="40" fill="#7D8794" opacity="0.55"/>
+  <path d="M185 337 Q175 344 185 351 Z" fill="#2B2B3C"/>
+  <line x1="30" y1="412" x2="527" y2="412" stroke="#C9B8A0" stroke-width="2"/>
+  <g font-size="12" fill="#2B2B3C">
+  <g stroke="#555" stroke-width="1.1">
+    <line x1="286" y1="76" x2="286" y2="120"/>
+    <line x1="150" y1="84" x2="208" y2="102"/>
+    <line x1="432" y1="66" x2="522" y2="70"/>
+    <line x1="116" y1="204" x2="116" y2="166"/>
+    <line x1="314" y1="204" x2="314" y2="192"/>
+    <line x1="466" y1="220" x2="466" y2="166"/>
+  </g>
+  <text x="286" y="70" text-anchor="middle" font-weight="bold">Aile haute (+ boudins ⬛)</text>
+  <text x="40" y="80" font-weight="bold" fill="#7D8794">Hélice 6 pales</text>
+  <text x="365" y="62" font-weight="bold" fill="#27AE60">Empennage en T</text>
+  <text x="77" y="218" font-weight="bold" fill="#F2994A">Porte cargo (avant)</text>
+  <text x="314" y="218" text-anchor="middle" font-weight="bold">Train dans les carénages</text>
+  <text x="420" y="234" font-weight="bold" fill="#27AE60">Porte passagers (arrière)</text>
+  <text x="530" y="186" font-weight="bold" fill="#EB5757">Béquille</text>
+  <text x="530" y="200" font-weight="bold" fill="#EB5757">de queue</text>
+</g>
+  <text x="40" y="262" font-size="14" font-weight="bold" fill="#2B2B3C">ATR 42 (même échelle) : même fuselage, mêmes systèmes… 4,5 m plus court</text>
+  <rect x="620" y="70" width="166" height="118" rx="12" fill="#fff" stroke="#E2D3BE" stroke-width="2"/><text x="632" y="94" font-size="15" font-weight="bold" fill="#2B2B3C">✈️ ATR 72-600</text><text x="632" y="116" font-size="12" fill="#2B2B3C">📏 27,2 m de long</text><text x="632" y="136" font-size="12" fill="#2B2B3C">💺 68 à 78 places</text><text x="632" y="156" font-size="12" fill="#2B2B3C">⚖️ ~23 t au décollage</text><text x="632" y="176" font-size="12" fill="#2B2B3C">⛽ ~5 000 kg de carburant</text>
+  <rect x="620" y="290" width="166" height="118" rx="12" fill="#fff" stroke="#E2D3BE" stroke-width="2"/><text x="632" y="314" font-size="15" font-weight="bold" fill="#2B2B3C">✈️ ATR 42-600</text><text x="632" y="336" font-size="12" fill="#2B2B3C">📏 22,7 m de long</text><text x="632" y="356" font-size="12" fill="#2B2B3C">💺 ~48 places</text><text x="632" y="376" font-size="12" fill="#2B2B3C">⚖️ ~18,6 t au décollage</text><text x="632" y="396" font-size="12" fill="#2B2B3C">⛽ ~4 500 kg de carburant</text>
+  <text x="400" y="430" font-size="12" fill="#555" text-anchor="middle">Le nom vient du nombre de places d'origine : ~42 et ~72 · ATR = Avions de Transport Régional (franco-italien, assemblé à Toulouse)</text>
+</svg>

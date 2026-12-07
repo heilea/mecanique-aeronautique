@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="Segoe UI, -apple-system, Arial, sans-serif">
+  <rect width="800" height="420" rx="20" fill="#FFF7EC"/>
+  <defs>
+    <marker id="r" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#EB5757"/></marker>
+    <marker id="b" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#2F80ED"/></marker>
+    <marker id="g" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#27AE60"/></marker>
+    <marker id="k" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 z" fill="#7D8794"/></marker>
+  </defs>
+  <text x="400" y="34" font-size="22" fill="#2B2B3C" text-anchor="middle" font-weight="bold">L'air de la cabine : d'où il vient, où il va 🌬️</text>
+  <!-- dehors / dedans -->
+  <g font-size="12" fill="#2B2B3C">
+    <rect x="24" y="52" width="230" height="64" rx="12" fill="#DCEBFB"/>
+    <text x="36" y="72" font-weight="bold" font-size="13">❄️ Dehors, à 11 000 m</text>
+    <text x="36" y="90">-55 °C, pression 4× plus faible</text>
+    <text x="36" y="106">➜ évanouissement en ~30 secondes</text>
+    <rect x="546" y="52" width="230" height="64" rx="12" fill="#E3F5E8"/>
+    <text x="558" y="72" font-weight="bold" font-size="13">😊 Dedans</text>
+    <text x="558" y="90">~22 °C, pression d'une altitude</text>
+    <text x="558" y="106">de ~2 000 m (station de ski 🎿)</text>
+  </g>
+  <!-- fuselage -->
+  <path d="M70 200 C70 168 96 150 140 150 L620 150 L740 132 L740 168 L650 262 L140 262 C96 262 70 236 70 200 Z" fill="#F4F7FB" stroke="#2B2B3C" stroke-width="2.5"/>
+  <line x1="90" y1="226" x2="660" y2="226" stroke="#8B5E3C" stroke-width="3"/>
+  <line x1="170" y1="172" x2="600" y2="172" stroke="#5B8BD0" stroke-width="6" stroke-dasharray="6 10" opacity="0.5"/>
+  <!-- aile + moteur -->
+  <path d="M300 244 L470 238 L480 248 L310 256 Z" fill="#FFC83D" stroke="#2B2B3C" stroke-width="1.2"/>
+  <rect x="250" y="272" width="120" height="40" rx="18" fill="#9B51E0"/>
+  <rect x="300" y="256" width="40" height="16" fill="#9AA5B1"/>
+  <!-- packs -->
+  <rect x="390" y="232" width="90" height="26" rx="6" fill="#2F80ED"/>
+  <text x="435" y="250" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">PACKS ❄️</text>
+  <!-- flux -->
+  <path d="M340 282 C380 282 384 262 396 258" fill="none" stroke="#EB5757" stroke-width="4" marker-end="url(#r)"/>
+  <path d="M480 240 C520 230 520 196 470 190 L180 190" fill="none" stroke="#2F80ED" stroke-width="4" marker-end="url(#b)"/>
+  <g stroke="#2F80ED" stroke-width="2.5" marker-end="url(#b)">
+    <line x1="230" y1="192" x2="230" y2="214"/><line x1="330" y1="192" x2="330" y2="214"/><line x1="430" y1="192" x2="430" y2="214"/>
+  </g>
+  <path d="M560 216 C590 210 590 196 560 192" fill="none" stroke="#27AE60" stroke-width="3" marker-end="url(#g)"/>
+  <path d="M600 236 L630 252 L644 278" fill="none" stroke="#7D8794" stroke-width="4" marker-end="url(#k)"/>
+  <rect x="626" y="254" width="26" height="8" fill="#7D8794" transform="rotate(-40 639 258)"/>
+  <!-- étiquettes -->
+  <g font-size="12" fill="#2B2B3C">
+    <circle cx="200" cy="300" r="11" fill="#EB5757"/><text x="200" y="304" fill="#fff" text-anchor="middle" font-weight="bold">1</text>
+    <text x="40" y="336" font-weight="bold" fill="#EB5757">Air chaud prélevé</text>
+    <text x="40" y="352">au compresseur du moteur</text>
+    <text x="40" y="368">(~200 °C, sous pression)</text>
+    <circle cx="436" cy="282" r="11" fill="#2F80ED"/><text x="436" y="286" fill="#fff" text-anchor="middle" font-weight="bold">2</text>
+    <text x="250" y="336" font-weight="bold" fill="#2F80ED">Les packs le refroidissent</text>
+    <text x="250" y="352">(comme une clim ❄️), puis</text>
+    <text x="250" y="368">il est soufflé dans la cabine</text>
+    <circle cx="560" cy="236" r="11" fill="#27AE60"/><text x="560" y="240" fill="#fff" text-anchor="middle" font-weight="bold">3</text>
+    <text x="456" y="300" font-weight="bold" fill="#27AE60">~50 % est recyclé</text>
+    <text x="456" y="316">à travers des filtres</text>
+    <text x="456" y="332">HEPA (comme à l'hôpital)</text>
+    <circle cx="676" cy="286" r="11" fill="#7D8794"/><text x="676" y="290" fill="#fff" text-anchor="middle" font-weight="bold">4</text>
+    <text x="620" y="320" font-weight="bold" fill="#555">Vanne de sortie</text>
+    <text x="620" y="336">plus ou moins ouverte,</text>
+    <text x="620" y="352">elle règle la pression</text>
+    <text x="620" y="368">comme un robinet 🚰</text>
+  </g>
+  <text x="400" y="402" font-size="13" fill="#2B2B3C" text-anchor="middle">L'air entre en continu et ressort en continu : l'air de la cabine est renouvelé toutes les ~2 à 3 minutes</text>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="Segoe UI, -apple-system, Arial, sans-serif">
+  <rect width="800" height="440" rx="20" fill="#FFF7EC"/>
+  <defs>
+    <marker id="k" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="7" refY="7" orient="auto"><path d="M0 0 L14 7 L0 14 z" fill="#2B2B3C"/></marker>
+  </defs>
+  <text x="400" y="34" font-size="22" fill="#2B2B3C" text-anchor="middle" font-weight="bold">L'hydraulique : les « muscles » de l'avion 💪</text>
+  <!-- principe -->
+  <text x="150" y="70" font-size="15" fill="#2B2B3C" text-anchor="middle" font-weight="bold">① Le principe (Pascal)</text>
+  <path d="M40 240 L40 300 L250 300 L250 200" fill="none" stroke="#2B2B3C" stroke-width="3"/>
+  <path d="M70 240 L70 280 L190 280 L190 200" fill="none" stroke="#2B2B3C" stroke-width="3"/>
+  <path d="M42 240 L68 240 L68 280 L192 280 L192 200 L248 200 L248 298 L42 298 Z" fill="#E86A92" opacity="0.55"/>
+  <rect x="40" y="226" width="30" height="14" fill="#7D8794"/>
+  <rect x="52" y="150" width="6" height="76" fill="#7D8794"/>
+  <rect x="190" y="182" width="60" height="18" fill="#7D8794"/>
+  <rect x="196" y="140" width="48" height="42" rx="4" fill="#2F80ED"/>
+  <text x="220" y="167" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">100 kg</text>
+  <line x1="55" y1="104" x2="55" y2="146" stroke="#EB5757" stroke-width="4" marker-end="url(#k)"/>
+  <text x="66" y="118" font-size="13" fill="#EB5757" font-weight="bold">10 kg ✋</text>
+  <text x="150" y="324" font-size="12" fill="#555" text-anchor="middle">liquide hydraulique (rose/violet)</text>
+  <text x="24" y="352" font-size="13" fill="#2B2B3C">Petite force sur un <tspan font-weight="bold">petit</tspan> piston</text>
+  <text x="24" y="370" font-size="13" fill="#2B2B3C">➜ grosse force sur un <tspan font-weight="bold">gros</tspan> piston</text>
+  <text x="24" y="396" font-size="13" fill="#2B2B3C">🚗 Comme le <tspan font-weight="bold">frein</tspan> de ta voiture</text>
+  <text x="24" y="414" font-size="13" fill="#2B2B3C">ou le <tspan font-weight="bold">cric hydraulique</tspan> du garage</text>
+  <line x1="296" y1="56" x2="296" y2="420" stroke="#E2D3BE" stroke-width="2" stroke-dasharray="6 6"/>
+  <!-- 3 circuits -->
+  <text x="550" y="70" font-size="15" fill="#2B2B3C" text-anchor="middle" font-weight="bold">② L'A320 : 3 circuits indépendants</text>
+  <g font-size="12" fill="#2B2B3C">
+    <rect x="312" y="84" width="150" height="300" rx="12" fill="#fff" stroke="#27AE60" stroke-width="3"/>
+    <rect x="312" y="84" width="150" height="32" rx="12" fill="#27AE60"/>
+    <text x="387" y="106" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">VERT</text>
+    <text x="324" y="138" font-weight="bold">Produit par :</text>
+    <text x="324" y="156">🔧 pompe du moteur 1</text>
+    <text x="324" y="200" font-weight="bold">Fait bouger :</text>
+    <text x="324" y="218">🛞 train d'atterrissage</text>
+    <text x="324" y="236">🛑 freins normaux</text>
+    <text x="324" y="254">🕹️ gouvernes</text>
+    <text x="324" y="272">🦅 volets et becs</text>
+    <text x="324" y="290">↩️ inverseur moteur 1</text>
+
+    <rect x="560" y="84" width="150" height="300" rx="12" fill="#fff" stroke="#E2B500" stroke-width="3"/>
+    <rect x="560" y="84" width="150" height="32" rx="12" fill="#F2C94C"/>
+    <text x="635" y="106" font-size="15" fill="#2B2B3C" text-anchor="middle" font-weight="bold">JAUNE</text>
+    <text x="572" y="138" font-weight="bold">Produit par :</text>
+    <text x="572" y="156">🔧 pompe du moteur 2</text>
+    <text x="572" y="174">⚡ pompe électrique</text>
+    <text x="572" y="192">✋ pompe à main</text>
+    <text x="572" y="218" font-weight="bold">Fait bouger :</text>
+    <text x="572" y="236">🛑 freins de parking</text>
+    <text x="572" y="254">🧳 portes cargo</text>
+    <text x="572" y="272">🕹️ gouvernes</text>
+    <text x="572" y="290">🦅 volets</text>
+    <text x="572" y="308">↩️ inverseur moteur 2</text>
+  </g>
+  <!-- PTU -->
+  <rect x="470" y="200" width="82" height="60" rx="10" fill="#fff" stroke="#2B2B3C" stroke-width="1.5"/>
+  <text x="511" y="222" font-size="14" text-anchor="middle" font-weight="bold" fill="#2B2B3C">PTU</text>
+  <text x="511" y="244" font-size="18" text-anchor="middle" fill="#2B2B3C">⇄</text>
+  <text x="511" y="282" font-size="11" text-anchor="middle" fill="#555">l'un aide</text>
+  <text x="511" y="296" font-size="11" text-anchor="middle" fill="#555">l'autre</text>
+  <g font-size="12" fill="#2B2B3C">
+    <rect x="718" y="84" width="74" height="300" rx="12" fill="#fff" stroke="#2F80ED" stroke-width="3"/>
+    <rect x="718" y="84" width="74" height="32" rx="12" fill="#2F80ED"/>
+    <text x="755" y="106" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">BLEU</text>
+    <text x="755" y="140" text-anchor="middle" font-weight="bold">Par :</text>
+    <text x="755" y="160" text-anchor="middle">⚡ pompe</text>
+    <text x="755" y="176" text-anchor="middle">électrique</text>
+    <text x="755" y="198" text-anchor="middle">🌀 éolienne</text>
+    <text x="755" y="214" text-anchor="middle">de secours</text>
+    <text x="755" y="244" text-anchor="middle" font-weight="bold">Pour :</text>
+    <text x="755" y="264" text-anchor="middle">🕹️ gouvernes</text>
+    <text x="755" y="284" text-anchor="middle">🦅 becs</text>
+    <text x="755" y="304" text-anchor="middle">⚡ secours</text>
+  </g>
+  <text x="550" y="408" font-size="13" fill="#2B2B3C" text-anchor="middle">Pression : 3 000 psi ≈ 207 bar, soit ~100 fois un pneu de voiture 🚗</text>
+</svg>

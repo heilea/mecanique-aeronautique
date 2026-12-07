@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Segoe UI, -apple-system, Arial, sans-serif">
+  <rect width="760" height="360" rx="20" fill="#FFF7EC"/>
+  <text x="380" y="34" font-size="22" fill="#2B2B3C" text-anchor="middle" font-weight="bold">Pourquoi ça vole ? Une aile + 4 forces ⚖️</text>
+  <defs>
+    <marker id="a" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#7FB3F5"/></marker>
+    <marker id="g" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="10" refY="10" orient="auto"><path d="M0 0 L20 10 L0 20 z" fill="#27AE60"/></marker>
+    <marker id="r" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="10" refY="10" orient="auto"><path d="M0 0 L20 10 L0 20 z" fill="#EB5757"/></marker>
+    <marker id="b" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="10" refY="10" orient="auto"><path d="M0 0 L20 10 L0 20 z" fill="#2F80ED"/></marker>
+    <marker id="o" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="10" refY="10" orient="auto"><path d="M0 0 L20 10 L0 20 z" fill="#F2994A"/></marker>
+  </defs>
+  <!-- ===== Partie gauche : le profil ===== -->
+  <text x="190" y="66" font-size="15" fill="#2B2B3C" text-anchor="middle" font-weight="bold">① Le profil d'aile (vu en coupe)</text>
+  <g fill="none" stroke="#7FB3F5" stroke-width="2" marker-end="url(#a)">
+    <path d="M24 152 C90 128 160 116 220 122 C280 128 320 156 366 172"/>
+    <path d="M24 178 C80 156 140 142 205 148 C265 154 310 180 366 198"/>
+    <path d="M24 246 C110 256 220 252 366 242"/>
+    <path d="M24 270 C120 276 230 272 366 264"/>
+  </g>
+  <path d="M72 200 C72 172 130 160 200 166 C260 172 305 190 332 202 C290 205 230 209 170 212 C110 215 72 214 72 200 Z" fill="#FFC83D" stroke="#2B2B3C" stroke-width="2.5"/>
+  <text x="190" y="158" font-size="20" fill="#2F80ED" text-anchor="middle" font-weight="bold">− − −</text>
+  <text x="150" y="236" font-size="20" fill="#EB5757" text-anchor="middle" font-weight="bold">+ + +</text>
+  <line x1="200" y1="190" x2="200" y2="96" stroke="#27AE60" stroke-width="6" marker-end="url(#g)"/>
+  <text x="212" y="108" font-size="14" fill="#27AE60" font-weight="bold">portance</text>
+  <text x="24" y="292" font-size="13" fill="#2B2B3C">Dessus (<tspan font-weight="bold">extrados</tspan>) : l'air accélère, la pression baisse 🔽</text>
+  <text x="24" y="310" font-size="13" fill="#2B2B3C">Dessous (<tspan font-weight="bold">intrados</tspan>) : l'air est freiné, la pression monte 🔼</text>
+  <text x="24" y="328" font-size="13" fill="#2B2B3C">➜ l'aile est <tspan font-weight="bold">aspirée</tspan> vers le haut et l'air est <tspan font-weight="bold">dévié vers le bas</tspan></text>
+  <text x="56" y="196" font-size="11" fill="#555" text-anchor="end">bord</text>
+  <text x="56" y="209" font-size="11" fill="#555" text-anchor="end">d'attaque</text>
+  <text x="352" y="230" font-size="11" fill="#555" text-anchor="end">bord de fuite</text>
+  <line x1="388" y1="60" x2="388" y2="330" stroke="#E2D3BE" stroke-width="2" stroke-dasharray="6 6"/>
+  <!-- ===== Partie droite : les 4 forces ===== -->
+  <text x="580" y="66" font-size="15" fill="#2B2B3C" text-anchor="middle" font-weight="bold">② Les 4 forces en vol</text>
+  <path d="M640 194 L668 150 L680 150 L676 194 Z" fill="#2F80ED"/>
+  <ellipse cx="580" cy="200" rx="88" ry="17" fill="#E8EEF7" stroke="#2B2B3C" stroke-width="2.5"/>
+  <path d="M500 196 C496 190 500 186 510 186 L520 186 L520 196 Z" fill="#2B2B3C" opacity="0.7"/>
+  <path d="M550 206 L620 204 L626 212 L556 216 Z" fill="#FFC83D" stroke="#2B2B3C" stroke-width="1.5"/>
+  <line x1="580" y1="184" x2="580" y2="96" stroke="#27AE60" stroke-width="7" marker-end="url(#g)"/>
+  <text x="596" y="110" font-size="15" fill="#27AE60" font-weight="bold">Portance ⬆️</text>
+  <text x="596" y="127" font-size="12" fill="#555">créée par les ailes</text>
+  <line x1="580" y1="220" x2="580" y2="304" stroke="#EB5757" stroke-width="7" marker-end="url(#r)"/>
+  <text x="596" y="294" font-size="15" fill="#EB5757" font-weight="bold">Poids ⬇️</text>
+  <text x="596" y="311" font-size="12" fill="#555">la gravité</text>
+  <line x1="488" y1="200" x2="414" y2="200" stroke="#2F80ED" stroke-width="7" marker-end="url(#b)"/>
+  <text x="400" y="236" font-size="15" fill="#2F80ED" font-weight="bold">⬅️ Poussée</text>
+  <text x="400" y="253" font-size="12" fill="#555">les moteurs</text>
+  <line x1="672" y1="200" x2="742" y2="200" stroke="#F2994A" stroke-width="7" marker-end="url(#o)"/>
+  <text x="664" y="236" font-size="15" fill="#F2994A" font-weight="bold">Traînée ➡️</text>
+  <text x="664" y="253" font-size="12" fill="#555">la résistance</text>
+  <text x="664" y="268" font-size="12" fill="#555">de l'air</text>
+  <text x="580" y="340" font-size="13" fill="#2B2B3C" text-anchor="middle">En croisière : portance = poids, poussée = traînée</text>
+</svg>

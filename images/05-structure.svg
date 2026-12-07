@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Segoe UI, -apple-system, Arial, sans-serif">
+  <rect width="800" height="400" rx="20" fill="#FFF7EC"/>
+  <text x="400" y="34" font-size="22" fill="#2B2B3C" text-anchor="middle" font-weight="bold">Le squelette de l'avion 🦴</text>
+  <text x="200" y="70" font-size="15" fill="#2B2B3C" text-anchor="middle" font-weight="bold">① Le fuselage, coupé en tranche</text>
+  <text x="600" y="70" font-size="15" fill="#2B2B3C" text-anchor="middle" font-weight="bold">② L'aile, vue de dessus sans sa « peau »</text>
+  <!-- fuselage -->
+  <circle cx="175" cy="225" r="110" fill="#F4F7FB"/>
+  <rect x="112" y="262" width="126" height="46" rx="6" fill="#FFE7A8"/>
+  <rect x="128" y="268" width="44" height="34" rx="4" fill="#FFC83D" stroke="#2B2B3C" stroke-width="1"/>
+  <rect x="178" y="268" width="44" height="34" rx="4" fill="#FFC83D" stroke="#2B2B3C" stroke-width="1"/>
+  <line x1="72" y1="252" x2="278" y2="252" stroke="#8B5E3C" stroke-width="6"/>
+  <g fill="#EB5757">
+    <rect x="96" y="222" width="20" height="26" rx="4"/><rect x="122" y="222" width="20" height="26" rx="4"/><rect x="148" y="222" width="20" height="26" rx="4"/>
+    <rect x="184" y="222" width="20" height="26" rx="4"/><rect x="210" y="222" width="20" height="26" rx="4"/><rect x="236" y="222" width="20" height="26" rx="4"/>
+  </g>
+  <rect x="88" y="150" width="50" height="22" rx="5" fill="#C9D3E3"/>
+  <rect x="212" y="150" width="50" height="22" rx="5" fill="#C9D3E3"/>
+  <circle cx="175" cy="225" r="111" fill="none" stroke="#27AE60" stroke-width="9" stroke-dasharray="5 38.6"/>
+  <circle cx="175" cy="225" r="104" fill="none" stroke="#2F80ED" stroke-width="7"/>
+  <circle cx="175" cy="225" r="117" fill="none" stroke="#7D8794" stroke-width="5"/>
+  <g font-size="13" fill="#2B2B3C">
+    <g stroke="#555" stroke-width="1.2">
+      <line x1="300" y1="118" x2="262" y2="140"/>
+      <line x1="300" y1="168" x2="278" y2="180"/>
+      <line x1="300" y1="216" x2="284" y2="214"/>
+      <line x1="300" y1="262" x2="270" y2="254"/>
+      <line x1="300" y1="310" x2="226" y2="292"/>
+    </g>
+    <text x="304" y="114" font-weight="bold" fill="#7D8794">Revêtement</text><text x="304" y="128" font-size="11" fill="#555">la « peau » en métal</text>
+    <text x="304" y="166" font-weight="bold" fill="#27AE60">Lisses</text><text x="304" y="180" font-size="11" fill="#555">renforts dans la longueur</text>
+    <text x="304" y="214" font-weight="bold" fill="#2F80ED">Cadre</text><text x="304" y="228" font-size="11" fill="#555">un anneau = une « côte »</text>
+    <text x="304" y="262" font-weight="bold" fill="#8B5E3C">Plancher</text><text x="304" y="276" font-size="11" fill="#555">posé sur des poutres</text>
+    <text x="304" y="314" font-weight="bold" fill="#C99A00">Soute 🧳</text><text x="304" y="328" font-size="11" fill="#555">bagages et fret</text>
+  </g>
+  <line x1="424" y1="80" x2="424" y2="380" stroke="#E2D3BE" stroke-width="2" stroke-dasharray="6 6"/>
+  <!-- aile -->
+  <path d="M440 110 L780 190 L780 235 L440 300 Z" fill="#E8EEF7" stroke="#2B2B3C" stroke-width="2"/>
+  <path d="M440 140 L780 196 L780 227 L440 262 Z" fill="#FFE7A8"/>
+  <g stroke="#9B51E0" stroke-width="4"><line x1="455" y1="146" x2="455" y2="257"/><line x1="495" y1="152" x2="495" y2="253"/><line x1="535" y1="159" x2="535" y2="249"/><line x1="575" y1="166" x2="575" y2="245"/><line x1="615" y1="172" x2="615" y2="241"/><line x1="655" y1="179" x2="655" y2="237"/><line x1="695" y1="186" x2="695" y2="233"/><line x1="735" y1="192" x2="735" y2="229"/></g>
+  <line x1="440" y1="140" x2="780" y2="196" stroke="#2F80ED" stroke-width="7"/>
+  <line x1="440" y1="262" x2="780" y2="227" stroke="#2F80ED" stroke-width="7"/>
+  <rect x="550" y="188" width="186" height="26" rx="8" fill="#FFF7EC" stroke="#2B2B3C" stroke-width="1"/>
+  <text x="560" y="206" font-size="15" fill="#2B2B3C" font-weight="bold">⛽ caisson = réservoir</text>
+  <g font-size="13" fill="#2B2B3C">
+    <g stroke="#555" stroke-width="1.2">
+      <line x1="520" y1="108" x2="540" y2="154"/>
+      <line x1="470" y1="330" x2="500" y2="257"/>
+      <line x1="650" y1="320" x2="675" y2="220"/>
+    </g>
+    <text x="470" y="104" font-weight="bold" fill="#2F80ED">Longeron avant</text>
+    <text x="410" y="346" font-weight="bold" fill="#2F80ED">Longeron arrière</text>
+    <text x="410" y="362" font-size="11" fill="#555">les « poutres » de l'aile</text>
+    <text x="600" y="336" font-weight="bold" fill="#9B51E0">Nervures</text>
+    <text x="600" y="352" font-size="11" fill="#555">donnent la forme du profil</text>
+  </g>
+</svg>
