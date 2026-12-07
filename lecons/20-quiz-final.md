@@ -36,18 +36,16 @@
 <details markdown="1">
 <summary markdown="span">✅ Corrections partie 1</summary>
 
-| # | Réponse | À relire |
-|---|---|---|
-| 1 | **B** la dérive | [Leçon 1](01-les-parties-dun-avion.md) |
-| 2 | **B** la droite | [Leçon 1](01-les-parties-dun-avion.md) |
-| 3 | **B** l'extrados | [Leçon 2](02-pourquoi-ca-vole.md) |
-| 4 | **C** 4 (vitesse au carré) | [Leçon 2](02-pourquoi-ca-vole.md) |
-| 5 | **B** une incidence trop forte | [Leçon 2](02-pourquoi-ca-vole.md) |
-| 6 | **A** les ailerons | [Leçon 3](03-les-commandes-de-vol.md) |
-| 7 | **B** annuler l'effort sur le manche | [Leçon 3](03-les-commandes-de-vol.md) |
-| 8 | **B** mettre le poids sur les roues | [Leçon 4](04-volets-becs-spoilers.md) |
-| 9 | **B** les cadres | [Leçon 5](05-la-structure.md) |
-| 10 | **C** heures de vol et cycles | [Leçon 5](05-la-structure.md) |
+- **1.** **B** la dérive · 📖 [Leçon 1](01-les-parties-dun-avion.md)
+- **2.** **B** la droite · 📖 [Leçon 1](01-les-parties-dun-avion.md)
+- **3.** **B** l'extrados · 📖 [Leçon 2](02-pourquoi-ca-vole.md)
+- **4.** **C** 4 (vitesse au carré) · 📖 [Leçon 2](02-pourquoi-ca-vole.md)
+- **5.** **B** une incidence trop forte · 📖 [Leçon 2](02-pourquoi-ca-vole.md)
+- **6.** **A** les ailerons · 📖 [Leçon 3](03-les-commandes-de-vol.md)
+- **7.** **B** annuler l'effort sur le manche · 📖 [Leçon 3](03-les-commandes-de-vol.md)
+- **8.** **B** mettre le poids sur les roues · 📖 [Leçon 4](04-volets-becs-spoilers.md)
+- **9.** **B** les cadres · 📖 [Leçon 5](05-la-structure.md)
+- **10.** **C** heures de vol et cycles · 📖 [Leçon 5](05-la-structure.md)
 </details>
 
 ---
@@ -78,18 +76,16 @@
 <details markdown="1">
 <summary markdown="span">✅ Corrections partie 2</summary>
 
-| # | Réponse | À relire |
-|---|---|---|
-| 11 | **C** 2 (et 2 bougies par cylindre) | [Leçon 6](06-moteur-a-pistons.md) |
-| 12 | **B** la manette rouge (mélange) | [Leçon 6](06-moteur-a-pistons.md) |
-| 13 | **B** toujours dangereuse ☠️ | [Leçon 6](06-moteur-a-pistons.md) |
-| 14 | **A** le givrage du carburateur | [Leçon 6](06-moteur-a-pistons.md) |
-| 15 | **B** au grand pas | [Leçon 7](07-lhelice.md) |
-| 16 | **A** aligner les pales avec le vent | [Leçon 7](07-lhelice.md) |
-| 17 | **B** aspirer, comprimer, brûler, détendre | [Leçon 8](08-le-turboreacteur.md) |
-| 18 | **B** le flux froid (~80 %) | [Leçon 8](08-le-turboreacteur.md) |
-| 19 | **B** le turbo | [Leçon 8](08-le-turboreacteur.md) |
-| 20 | **B** électricité et air comprimé | [Leçon 9](09-turbopropulseur-et-apu.md) |
+- **11.** **C** 2 (et 2 bougies par cylindre) · 📖 [Leçon 6](06-moteur-a-pistons.md)
+- **12.** **B** la manette rouge (mélange) · 📖 [Leçon 6](06-moteur-a-pistons.md)
+- **13.** **B** toujours dangereuse ☠️ · 📖 [Leçon 6](06-moteur-a-pistons.md)
+- **14.** **A** le givrage du carburateur · 📖 [Leçon 6](06-moteur-a-pistons.md)
+- **15.** **B** au grand pas · 📖 [Leçon 7](07-lhelice.md)
+- **16.** **A** aligner les pales avec le vent · 📖 [Leçon 7](07-lhelice.md)
+- **17.** **B** aspirer, comprimer, brûler, détendre · 📖 [Leçon 8](08-le-turboreacteur.md)
+- **18.** **B** le flux froid (~80 %) · 📖 [Leçon 8](08-le-turboreacteur.md)
+- **19.** **B** le turbo · 📖 [Leçon 8](08-le-turboreacteur.md)
+- **20.** **B** électricité et air comprimé · 📖 [Leçon 9](09-turbopropulseur-et-apu.md)
 </details>
 
 ---
@@ -128,22 +124,20 @@
 <details markdown="1">
 <summary markdown="span">✅ Corrections partie 3</summary>
 
-| # | Réponse | À relire |
-|---|---|---|
-| 21 | **B** dans les ailes | [Leçon 10](10-le-carburant.md) |
-| 22 | **B** du Jet A-1 (c'est une turbine) | [Leçon 9](09-turbopropulseur-et-apu.md), [10](10-le-carburant.md) |
-| 23 | **B** de l'eau 💧 | [Leçon 10](10-le-carburant.md) |
-| 24 | **C** 3 (Vert, Bleu, Jaune) | [Leçon 11](11-lhydraulique.md) |
-| 25 | **A** la PTU | [Leçon 11](11-lhydraulique.md) |
-| 26 | **B** des équipements plus légers | [Leçon 12](12-lelectricite.md) |
-| 27 | **B** les cuisines ☕ | [Leçon 12](12-lelectricite.md) |
-| 28 | **C** à l'azote | [Leçon 13](13-train-et-freins.md) |
-| 29 | **B** le train est sorti et verrouillé | [Leçon 13](13-train-et-freins.md) |
-| 30 | **B** la vanne de sortie | [Leçon 14](14-air-et-pressurisation.md) |
-| 31 | **B** la pression due à la vitesse | [Leçon 15](15-instruments-et-avionique.md) |
-| 32 | **B** orange 🟧 | [Leçon 15](15-instruments-et-avionique.md) |
-| 33 | **B** vert | [Leçon 16](16-givre-feu-et-lumieres.md) |
-| 34 | **A** « mes moteurs tournent » | [Leçon 16](16-givre-feu-et-lumieres.md) |
+- **21.** **B** dans les ailes · 📖 [Leçon 10](10-le-carburant.md)
+- **22.** **B** du Jet A-1 (c'est une turbine) · 📖 [Leçon 9](09-turbopropulseur-et-apu.md), [10](10-le-carburant.md)
+- **23.** **B** de l'eau 💧 · 📖 [Leçon 10](10-le-carburant.md)
+- **24.** **C** 3 (Vert, Bleu, Jaune) · 📖 [Leçon 11](11-lhydraulique.md)
+- **25.** **A** la PTU · 📖 [Leçon 11](11-lhydraulique.md)
+- **26.** **B** des équipements plus légers · 📖 [Leçon 12](12-lelectricite.md)
+- **27.** **B** les cuisines ☕ · 📖 [Leçon 12](12-lelectricite.md)
+- **28.** **C** à l'azote · 📖 [Leçon 13](13-train-et-freins.md)
+- **29.** **B** le train est sorti et verrouillé · 📖 [Leçon 13](13-train-et-freins.md)
+- **30.** **B** la vanne de sortie · 📖 [Leçon 14](14-air-et-pressurisation.md)
+- **31.** **B** la pression due à la vitesse · 📖 [Leçon 15](15-instruments-et-avionique.md)
+- **32.** **B** orange 🟧 · 📖 [Leçon 15](15-instruments-et-avionique.md)
+- **33.** **B** vert · 📖 [Leçon 16](16-givre-feu-et-lumieres.md)
+- **34.** **A** « mes moteurs tournent » · 📖 [Leçon 16](16-givre-feu-et-lumieres.md)
 </details>
 
 ---
@@ -166,14 +160,12 @@
 <details markdown="1">
 <summary markdown="span">✅ Corrections partie 4</summary>
 
-| # | Réponse | À relire |
-|---|---|---|
-| 35 | **B** tour avion, visite A, visite C | [Leçon 17](17-lentretien.md) |
-| 36 | **B** l'avionique | [Leçon 17](17-lentretien.md) |
-| 37 | **A** ce qui peut être en panne | [Leçon 17](17-lentretien.md) |
-| 38 | **B** la signature d'une APRS | [Leçon 17](17-lentretien.md) |
-| 39 | **B** le moteur droit, hélice bloquée | [Leçon 19](19-atr-42-et-72.md) |
-| 40 | **B** la longueur et le nombre de places | [Leçon 19](19-atr-42-et-72.md) |
+- **35.** **B** tour avion, visite A, visite C · 📖 [Leçon 17](17-lentretien.md)
+- **36.** **B** l'avionique · 📖 [Leçon 17](17-lentretien.md)
+- **37.** **A** ce qui peut être en panne · 📖 [Leçon 17](17-lentretien.md)
+- **38.** **B** la signature d'une APRS · 📖 [Leçon 17](17-lentretien.md)
+- **39.** **B** le moteur droit, hélice bloquée · 📖 [Leçon 19](19-atr-42-et-72.md)
+- **40.** **B** la longueur et le nombre de places · 📖 [Leçon 19](19-atr-42-et-72.md)
 </details>
 
 ---
